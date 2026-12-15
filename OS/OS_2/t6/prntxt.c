@@ -1,6 +1,8 @@
 #include <stdio.h>
-// #include <unistd.h>
+#include <unistd.h>
+#include <stdlib.h>
 #include <getopt.h>
+#include <ctype.h>
 
 
 int main(int argc, char *argv[])
@@ -83,7 +85,7 @@ int main(int argc, char *argv[])
     {
         for (int j = optind; j < argc; j++)
         {
-            printf("%s%s", argv[j], (j < argc - 1) ? "\n" : "");
+            printf("%s%s", argv[j], (j < argc - 1) ? " " : "");
         }
         printf("\n");
 
