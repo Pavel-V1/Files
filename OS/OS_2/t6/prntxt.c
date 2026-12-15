@@ -5,7 +5,7 @@
 
 int main(int argc, char *argv[])
 {
-    char *local_error_message = "usage: prntxt -n|--number <N> [-t|--timeout [<T>]] -- <TEXT>\n";  // fprintf(stderr, local_error_message);
+    char *local_error_message = "usage: prntxt -n|--number <N> [-t|--timeout [<T>]] -- <TEXT>\n";
     int number = 0;
     int has_number = 0;
     unsigned int timeout = 0;
@@ -72,6 +72,27 @@ int main(int argc, char *argv[])
                 break;
         }
     }
+
+    if (!has_number || optind >= argc)
+    {
+        fprintf(stderr, "Error: missing required arguments\n%s", local_error_message);
+        return 1;
+    }
+
+    for (int i = 0; i < number; i++)
+    {
+        for (int j = optind; j < argc; j++)
+        {
+            printf("%s%s", argv[j], (j < argc - 1) ? "\n" : "");
+        }
+        printf("\n");
+
+        if (timeout > 0 && i < number - 1)
+        {
+            sleep(timeout);
+        }
+    }
+
     return 0;
 }
 
