@@ -1,0 +1,7 @@
+git config --global user.name "" 
+# вводите своё имя или ник латиницей и в кавычках
+
+git config --global user.email ""
+# здесь нужно ввести свой реальный e-mail
+
+https://practicum.yandex.ru/trainer/ap-frontend-st/lesson/e6fcc6d7-3522-4a96-bf13-f6b6e934c44f/
