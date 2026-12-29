@@ -1,0 +1,292 @@
+{UTF-8}
+acceptance rate  = A FUNCTION OF( )
+	~	
+	~		|
+
+acceptance testing  = A FUNCTION OF( -acceptance rate,unit test rate)
+	~	
+	~		|
+
+delay  = A FUNCTION OF( )
+	~	
+	~		|
+
+delay in Scrum sprint  = A FUNCTION OF( )
+	~	
+	~		|
+
+Elaborated Planning  = A FUNCTION OF( work in input,-work in output)
+	~	
+	~		|
+
+error at the end of the Scrum sprint or in Waterfall  = A FUNCTION OF( )
+	~	
+	~		|
+
+error in Kanban  = A FUNCTION OF( )
+	~	
+	~		|
+
+error in sprint Scrum or in Waterfall  = A FUNCTION OF( )
+	~	
+	~		|
+
+Fraction work done  = A FUNCTION OF( requirements develop rate,-rework discovery in Scrum or in Waterfall\
+		,-work done rate)
+	~	
+	~		|
+
+input features  = A FUNCTION OF( switch)
+	~	
+	~		|
+
+input requirements  = A FUNCTION OF( )
+	~	
+	~		|
+
+Live  = A FUNCTION OF( acceptance rate)
+	~	
+	~		|
+
+No developers  = A FUNCTION OF( )
+	~	
+	~		|
+
+No requirements to do in each iteration  = A FUNCTION OF( rework discovery in Scrum or in Waterfall\
+		,work to do in waterfall)
+	~	
+	~		|
+
+Original Work to Do= INTEG (-work in input-work to do in Kanban,
+		210)
+	~	
+	~		|
+
+Product Backlog  = A FUNCTION OF( -input features,-input requirements,work in output,\
+		work to do in Kanban)
+	~	
+	~		|
+
+productivity  = A FUNCTION OF( )
+	~	
+	~		|
+
+requirements develop rate  = A FUNCTION OF( error in Kanban,error in sprint Scrum or in Waterfall\
+		,No developers,productivity)
+	~	
+	~		|
+
+Rework  = A FUNCTION OF( -rework discovery,rework discovery in Scrum or in Waterfall)
+	~	
+	~		|
+
+rework discovery  = A FUNCTION OF( )
+	~	
+	~		|
+
+rework discovery in Scrum or in Waterfall  = A FUNCTION OF( error at the end of the Scrum sprint or in Waterfall\
+		)
+	~	
+	~		|
+
+selected features in output  = A FUNCTION OF( delay in Scrum sprint)
+	~	
+	~		|
+
+Selected Requirements  = A FUNCTION OF( input requirements,-requirements develop rate\
+		,rework discovery,selected features in output)
+	~	
+	~		|
+
+Sprint Backlog  = A FUNCTION OF( input features,-selected features in output)
+	~	
+	~		|
+
+switch  = A FUNCTION OF( )
+	~	
+	~		|
+
+test rate  = A FUNCTION OF( )
+	~	
+	~		|
+
+unit test rate  = A FUNCTION OF( )
+	~	
+	~		|
+
+work done  = A FUNCTION OF( -test rate,work done rate)
+	~	
+	~		|
+
+work done rate  = A FUNCTION OF( error at the end of the Scrum sprint or in Waterfall\
+		)
+	~	
+	~		|
+
+work done to test  = A FUNCTION OF( test rate,-unit test rate)
+	~	
+	~		|
+
+work in input  = A FUNCTION OF( switch)
+	~	
+	~		|
+
+work in output  = A FUNCTION OF( delay)
+	~	
+	~		|
+
+work to do in Kanban  = A FUNCTION OF( )
+	~	
+	~		|
+
+work to do in waterfall  = A FUNCTION OF( )
+	~	
+	~		|
+
+********************************************************
+	.Control
+********************************************************~
+		Simulation Control Parameters
+	|
+
+FINAL TIME  = 100
+	~	Day
+	~	The final time for the simulation.
+	|
+
+INITIAL TIME  = 0
+	~	Day
+	~	The initial time for the simulation.
+	|
+
+SAVEPER  = 
+        TIME STEP
+	~	Day [0,?]
+	~	The frequency with which output is stored.
+	|
+
+TIME STEP  = 1
+	~	Day [0,?]
+	~	The time step for the simulation.
+	|
+
+\\\---/// Sketch information - do not modify anything except names
+V300  Do not put anything below this section - it will be ignored
+*View 1
+$-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,75,2
+10,1,Original Work to Do,164,671,46,32,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,2,Elaborated Planning,292,511,45,25,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,3,Sprint Backlog,387,397,36,27,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,4,Product Backlog,162,304,46,31,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,5,Selected Requirements,489,297,54,26,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,6,Rework,671,404,37,22,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,7,Fraction work done,964,338,40,78,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,8,Live,1147,288,39,23,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,9,acceptance testing,1149,430,44,25,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,10,work done to test,1152,556,42,27,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,11,work done,928,556,44,22,3,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,12,14,2,100,0,0,22,0,192,0,-1--1--1,,1|(185,511)|
+1,13,14,4,4,0,0,22,0,192,0,-1--1--1,,1|(185,386)|
+11,14,0,185,445,8,7,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,15,work in output,232,445,39,28,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,16,18,1,100,0,0,22,0,192,0,-1--1--1,,1|(243,662)|
+1,17,18,2,4,0,0,22,0,192,0,-1--1--1,,1|(285,596)|
+11,18,0,285,662,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,19,work in input,329,662,36,31,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,20,22,1,100,0,0,22,0,192,0,-1--1--1,,1|(133,594)|
+1,21,22,4,4,0,0,22,0,192,0,-1--1--1,,1|(133,436)|
+11,22,0,133,544,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,23,work to do in Kanban,191,544,50,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,24,26,4,100,0,0,22,0,192,0,-1--1--1,,1|(237,320)|
+1,25,26,3,4,0,0,22,0,192,0,-1--1--1,,1|(274,397)|
+11,26,0,274,320,8,6,33,3,0,0,1,0,0,0,0,0,0,0,0,0
+10,27,input features,274,352,54,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,28,30,4,100,0,0,22,0,192,0,-1--1--1,,1|(280,293)|
+1,29,30,5,4,0,0,22,0,192,0,-1--1--1,,1|(400,293)|
+11,30,0,359,293,6,8,34,3,0,0,1,0,0,0,0,0,0,0,0,0
+10,31,input requirements,359,316,85,15,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,32,34,3,100,0,0,22,0,192,0,-1--1--1,,1|(448,401)|
+1,33,34,5,4,0,0,22,0,192,0,-1--1--1,,1|(482,359)|
+11,34,0,482,401,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,35,selected features in output,535,401,45,32,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,36,38,6,100,0,0,22,0,192,0,-1--1--1,,1|(608,404)|
+1,37,38,5,4,0,0,22,0,192,0,-1--1--1,,1|(608,297)|
+11,38,0,608,365,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,39,rework discovery,679,365,63,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,40,42,5,100,0,0,22,0,192,0,-1--1--1,,1|(621,283)|
+1,41,42,7,4,0,0,22,0,192,0,-1--1--1,,1|(817,283)|
+11,42,0,705,283,6,8,34,3,0,0,1,0,0,0,0,0,0,0,0,0
+10,43,requirements develop rate,705,317,52,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,44,46,7,100,0,0,22,0,192,0,-1--1--1,,1|(876,401)|
+1,45,46,6,4,0,0,22,0,192,0,-1--1--1,,1|(762,401)|
+11,46,0,822,401,6,8,34,3,0,0,1,0,0,0,0,0,0,0,0,0
+10,47,rework discovery in Scrum or in Waterfall,822,435,78,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,48,50,7,100,0,0,22,0,192,0,-1--1--1,,1|(958,445)|
+1,49,50,11,4,0,0,22,0,192,0,-1--1--1,,1|(958,510)|
+11,50,0,958,481,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,51,work done rate,1023,481,57,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,52,54,11,100,0,0,22,0,192,0,-1--1--1,,1|(996,558)|
+1,53,54,10,4,0,0,22,0,192,0,-1--1--1,,1|(1071,558)|
+11,54,0,1026,558,6,8,34,3,0,0,1,0,0,0,0,0,0,0,0,0
+10,55,test rate,1026,592,46,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,56,58,10,100,0,0,22,0,192,0,-1--1--1,,1|(1152,516)|
+1,57,58,9,4,0,0,22,0,192,0,-1--1--1,,1|(1152,473)|
+11,58,0,1152,498,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,59,unit test rate,1210,498,50,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,60,62,9,100,0,0,22,0,192,0,-1--1--1,,1|(1151,392)|
+1,61,62,8,4,0,0,22,0,192,0,-1--1--1,,1|(1151,339)|
+11,62,0,1151,373,8,6,33,3,0,0,4,0,0,0,0,0,0,0,0,0
+10,63,acceptance rate,1219,373,60,26,40,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,64,switch,140,174,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,65,error in Kanban,469,143,60,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,66,No developers,602,142,55,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,67,productivity,725,140,46,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,68,error in sprint Scrum or in Waterfall,860,148,75,30,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,69,65,42,1,0,0,0,0,192,0,-1--1--1,,1|(579,230)|
+1,70,66,42,1,0,0,0,0,192,0,-1--1--1,,1|(667,212)|
+1,71,67,42,1,0,0,0,0,192,0,-1--1--1,,1|(721,212)|
+1,72,68,42,1,0,0,0,0,192,0,-1--1--1,,1|(781,230)|
+1,73,64,26,1,0,0,0,0,192,0,-1--1--1,,1|(236,253)|
+1,74,64,18,1,0,0,0,0,192,0,-1--1--1,,1|(100,512)|
+10,75,delay,371,465,27,13,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,76,delay in Scrum sprint,509,506,56,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,77,75,15,1,0,0,0,0,192,0,-1--1--1,,1|(327,440)|
+1,78,76,35,1,0,0,0,0,192,0,-1--1--1,,1|(548,455)|
+10,79,error at the end of the Scrum sprint or in Waterfall,1058,184,85,46,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,80,No requirements to do in each iteration,654,599,72,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+10,81,work to do in waterfall,801,544,50,26,8,3,0,0,-1,0,0,0,0,0,0,0,0,0
+1,82,79,51,1,0,0,0,0,192,0,-1--1--1,,1|(1060,335)|
+1,83,47,80,1,0,0,0,0,192,0,-1--1--1,,1|(713,505)|
+1,84,81,80,1,0,0,0,0,192,0,-1--1--1,,1|(757,587)|
+1,85,79,46,1,0,0,0,0,192,0,-1--1--1,,1|(871,269)|
+///---\\\
+:L<%^E!@
+5:Original Work to Do
+19:75,0
+24:0
+25:0
+26:0
+23:0
+15:0,0,0,0,0,0
+27:0,
+34:0,
+42:0
+72:0
+73:0
+95:0
+96:0
+97:0
+77:0
+78:0
+102:1
+93:0
+94:0
+92:0
+91:0
+90:0
+87:0
+75:
+43:
+103:8,8,8,3,8
+105:0,0,0,0,0,0,0,0,0,0
+104:Vensim Sans|12||0-0-0|0-0-0|-1--1--1|0-0-255|192-192-192|-1--1--1
