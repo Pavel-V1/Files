@@ -8,6 +8,7 @@
 int main(int argc, char *argv[])
 {
     if (argc < 3) {
+        printf("Usage: %s <prog> <file>\n", argv[0]);
         return 1;
     }
 
@@ -27,21 +28,30 @@ int main(int argc, char *argv[])
             perror("open");
             _exit(1);
         }
-        if (dup2(tmp, 1) == -1)
+        if (dup2(tmp, STDOUT_FILENO) == -1)
         {
             perror("dup2");
             close(tmp);
             _exit(1);
         }
-        close(tmp);
+        if (tmp != STDOUT_FILENO)
+        {
+            close(tmp);
+        }
         execlp(prog, prog, NULL);
-        perror("execl");
+        perror("execlp");
         _exit(1);
     }
     printf("waiting for child %d ...\n", pid);
     int code;
     pid_t cpid = wait(&code);
-    printf("child %d is done with code %d\n", cpid, code);
+    if (WIFEXITED(code))
+    {
+        printf("child %d is done with code %d\n", cpid, WEXITSTATUS(code));
+    }
+    else if (WIFSIGNALED(code)) {
+        printf("child %d killed by signal %d\n", cpid, WTERMSIG(code));
+    }
     return 0;
 }
 
