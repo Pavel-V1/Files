@@ -5,6 +5,8 @@
 #include <sys/stat.h>
 #include <fcntl.h>
 
+// gcc launch.c -o launch
+
 int main(int argc, char *argv[])
 {
     if (argc < 3) {

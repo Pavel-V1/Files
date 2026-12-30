@@ -11,6 +11,7 @@
 #include <sys/stat.h>
 #include <errno.h>
 
+// gcc task8.c -o task8
 
 // Написать программу для Linux, которая выполняет следующие действия:
 int main()
@@ -31,16 +32,16 @@ int main()
   }
 
   // 2) Создает в текущем каталоге именованный канал с именем reqests и открывает его для чтения
-  if (mkfifo("requests", 0666) != 0)
+  if (mkfifo("reqests", 0666) != 0)
   {
     perror("mkfifo");
     kill(pid, SIGTERM);
     return 1;
   }
-  int requests_fd = open("requests", O_RDWR | O_NONBLOCK);
+  int requests_fd = open("reqests", O_RDWR | O_NONBLOCK);
   if (requests_fd == -1) {
     perror("open");
-    unlink("requests");
+    unlink("reqests");
     kill(pid, SIGTERM);
     return 1;
   }
@@ -76,7 +77,7 @@ int main()
       int n = read(requests_fd, buf, sizeof(buf));
       if (n > 0)
       {
-        printf("Received from channel: %.*s\n", n, buf);
+        printf("Received from channel: %.*s", n, buf);
       }
     }
 
@@ -93,7 +94,7 @@ int main()
     {
       struct signalfd_siginfo siginfo = {};
       read(sigint_fd, &siginfo, sizeof(siginfo));
-      printf("Received signal (SIGINT): %s\n", strsignal(siginfo.ssi_signo));
+      printf("\nReceived signal (SIGINT): %s\n", strsignal(siginfo.ssi_signo));
       break;
     }
   }
@@ -116,6 +117,6 @@ int main()
   close(requests_fd);
   close(sigint_fd);
   close(sigusr1_fd);
-  unlink("requests");
+  unlink("reqests");
   return 0;
 }
