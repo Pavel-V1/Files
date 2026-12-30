@@ -49,9 +49,14 @@ int main(int argc, char *argv[])
     pid_t cpid = wait(&code);
     if (WIFEXITED(code))
     {
+        if (WEXITSTATUS(code) != 0)
+        {
+            unlink(file);
+        }
         printf("child %d is done with code %d\n", cpid, WEXITSTATUS(code));
     }
     else if (WIFSIGNALED(code)) {
+        unlink(file);
         printf("child %d killed by signal %d\n", cpid, WTERMSIG(code));
     }
     return 0;
